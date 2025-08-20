@@ -1,0 +1,36 @@
+body {
+    background-color: rgba(185, 197, 249, 0.427);
+}
+button {
+    border: unset;
+    padding: 15px;
+    background-color: unset;
+    cursor: pointer;
+}
+section {
+    width: 35%;
+    margin: auto;
+    display: block;
+    border-radius: 25px;
+    padding: 25px;
+    background-color: #fff;
+}
+.controls .btns{
+    display: flex;
+    justify-content: space-evenly;
+}
+.controls .btns button:nth-of-type(2) {
+    background-color: rgba(89, 18, 230, 0.626);
+    border-radius: 50%;
+    color: #fff;
+}
+.controls .btns button:nth-of-type(2):hover{
+    color: rgba(89, 18, 230, 0.626);
+    background-color: #fff;
+}
+.soundVal {
+    margin: 20px auto;
+}
+.soundVal input {
+    width: 90%;
+}

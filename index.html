@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+    <section>
+        <div class="res">
+            <audio controls >
+                <source id="audioTrack" src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+            </audio>
+            <h1></h1>
+            <h3></h3>
+        </div>
+        <div class="controls">
+            <div class="btns">
+                <button onclick="prevMusic()">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+                <button onclick="playMusic()">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+                <button onclick="stopMusic()">
+                    <i class="fa-solid fa-stop"></i>
+                </button>
+                <button onclick="nextMusic()">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+            </div>
+            <div class="soundVal">
+                <i class="fa-solid fa-volume-low"></i>
+                <input type="range" name="" id="" min="0">
+            </div>
+        </div>
+    </section>
+    <script src="./main.js"></script>
+</body>
+</html>
